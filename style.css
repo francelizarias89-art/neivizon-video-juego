@@ -1,0 +1,38 @@
+body{
+    font-family: dimes 'Times New Roman', Times, serif;
+    text-align: center;
+    background: #f3e9c6;
+}
+
+h1{
+    margin-top: 20px;
+    color: rgb(19, 110, 230);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px; 
+}
+
+#board{
+    width: 300px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+}
+
+.cell{
+    width: 100px;
+    height: 100px;
+    background: rgb(82, 182, 212);
+    border: 2px solid black;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
